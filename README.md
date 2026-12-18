@@ -19,7 +19,7 @@ Python 3.9+, FastAPI, Uvicorn, pytest
 
 ```bash
 # 1. Clone the repository
-git clone <YOUR-REPO-URL>
+git clone <https://github.com/hansitha-1/startrail-brief-generator.git >
 cd startrail-brief-generator
 
 # 2. Create and activate a virtual environment
