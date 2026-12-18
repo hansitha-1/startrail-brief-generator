@@ -58,7 +58,7 @@ def generate_brief(theme: str, difficulty: int) -> str:
     if theme not in THEMES:
         raise ValueError(f"Invalid theme '{theme}'. Choose one of: {', '.join(VALID_THEMES)}.")
     if not isinstance(difficulty, int) or isinstance(difficulty, bool):
-        raise ValueError("Difficulty must be a whole number.")
+        raise ValueError("Difficulty must be a whole number.")  # noqa: TRY004 - API handles one error type (ValueError)
     if not MIN_DIFFICULTY <= difficulty <= MAX_DIFFICULTY:
         raise ValueError(f"Difficulty must be between {MIN_DIFFICULTY} and {MAX_DIFFICULTY}.")
 
